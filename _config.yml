@@ -5,6 +5,7 @@ description: "Web development and design blog by John, featuring real projects, 
 author:
   name: WiredJohn
 timezone: Europe/London
+future: true
 
 twitter:
   card: summary_large_image
